@@ -14,7 +14,7 @@ Example:
 
 JIDL currently supports 4 different dataloggers:
 
-* _dummy_ which does not save data to a database, but just prints it out to the standard output
-* _sqlite_ to save data onto a SQLite database
+* [[dummy|Dummy datalogger]] which does not save data to a database, but just prints it out to the standard output
+* [[sqlite|SQLite datalogger]] to save data onto a SQLite database
 * _mariadb_ to save data onto a MariaDB database
 * _monetdb_ to save data onto a MonetDB database
