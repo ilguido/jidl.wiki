@@ -4,7 +4,7 @@ The title of the section is the alphanumeric mnemonic name of the variable, foll
 
 ## Parameter: address
 
-This is the name of the variable to read.
+This is a valid PLC4J address for the variable to read.
 
 ## Parameter: type
 
