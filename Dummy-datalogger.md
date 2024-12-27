@@ -1,4 +1,4 @@
-A dummy datalogger reads its configuration from an INI file instead of a database, and prints all the data to the standard output, without saving it to a database.
+A dummy datalogger reads its configuration from an INI file instead of a [[database|Database]], and prints all the data to the standard output, without saving it to a [[database|Database]].
 
 # Section: datalogger
 
