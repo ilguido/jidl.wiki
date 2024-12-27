@@ -37,7 +37,7 @@ JIDL recognizes the following connections:
 * json to a json source (read only)
 * modbus to a Modbus TCP source
 * opcua to an OPCUA source
-* S7 to a Siemens GET/PUT source
+* [[S7|S7 connection]] to a Siemens GET/PUT source
 
 ### Example
 
