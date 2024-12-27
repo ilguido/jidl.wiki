@@ -12,7 +12,7 @@ There are currently two user interfaces:
 * _com.github.ilguido.jidl.jidlcl_ is a very simple command line interface
 * _com.github.ilguido.jidl.gui.jidlss_ is a simple system tray utility, which can be used to load a [[configuration file|Configuration file]] and then launch and stop JIDL
 
-JIDL requires a [[configuration file|Configuration file]] and a database to start.
+JIDL requires a [[configuration file|Configuration file]] and a [[database|Database]] to start.
 
 ## Command line interface
 
