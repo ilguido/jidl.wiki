@@ -3,7 +3,7 @@ Through a connection, JIDL can read and write variables from remote devices, lik
 
 # Structure of the database
 
-The database has at least 2 tables, usually more.
+The database has at least 2 tables, more for practical purposes.
 
 ## Table: JIDL Diagnostics
 
