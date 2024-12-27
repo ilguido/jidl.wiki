@@ -4,6 +4,10 @@ JIDL uses PLC4J to establish a GET/PUT connection to a Siemens PLC.
 
 The title of the section is an alphanumeric mnemonic name for the connection.
 
+## Parameter: type
+
+It is _S7_ for an S7 connection.
+
 ## Parameter: address
 
 The IP address of the GET/PUT device.
