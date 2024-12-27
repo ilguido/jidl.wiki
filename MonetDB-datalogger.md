@@ -1,15 +1,15 @@
-A Monet DB datalogger reads its configuration from a Monet DB database. It saves the data to the same database.
+A MonetDB datalogger reads its configuration from a MonetDB database. It saves the data to the same database.
 
 # Section: datalogger
 
 ## Parameter: name
-The name of the Monet DB database.
+The name of the MonetDB database.
 
 ## Parameter: dir
 The working directory.
 
 ## Parameter: type
-Write _monetdb_ for the Monet DB datalogger.
+Write _monetdb_ for the MonetDB datalogger.
 
 ## Parameter: username
 The user name to log into the database.
@@ -38,5 +38,5 @@ A crytpographic key. If this parameter is defined, then it is used to decrypt lo
     port=50000
     key=mysecretkey
 
-This configuration file: set up a Monet DB datalogger which reads its configuration from the database _jidldb_ on the remote server listening at _192.168.192.168:5000_.
+This configuration file: set up a MonetDB datalogger which reads its configuration from the database _jidldb_ on the remote server listening at _192.168.192.168:5000_.
 The login credentials for the server are username _user_ and password _123456_.
