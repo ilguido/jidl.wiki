@@ -38,5 +38,5 @@ A crytpographic key. If this parameter is defined, then it is used to decrypt lo
     port=50000
     key=mysecretkey
 
-This configuration file: set up an MariaDB datalogger which reads its configuration from the database _jidldb_ on the remote server listening at _192.168.192.168:5000_.
+This configuration file: set up a MariaDB datalogger which reads its configuration from the database _jidldb_ on the remote server listening at _192.168.192.168:5000_.
 The login credentials for the server are username _user_ and password _123456_.
