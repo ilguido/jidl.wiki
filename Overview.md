@@ -10,9 +10,9 @@ Use JIDL as a library for other software or launch one of its user interfaces.
 
 There are currently two user interfaces:
 * _com.github.ilguido.jidl.jidlcl_ is a very simple command line interface
-* _com.github.ilguido.jidl.gui.jidlss_ is a simple system tray utility, which can be used to load a configuration file and then launch and stop JIDL
+* _com.github.ilguido.jidl.gui.jidlss_ is a simple system tray utility, which can be used to load a [[configuration file|Configuration file]] and then launch and stop JIDL
 
-JIDL requires a configuration file and a database to start.
+JIDL requires a [[configuration file|Configuration file]] and a database to start.
 
 ## Command line interface
 
@@ -20,7 +20,7 @@ Launch the class _com.github.ilguido.jidl.jidlcl_.
 
 ### Command line switches
 
-* _-c <filename>_ select _<filename>_ as a configuration file
+* _-c <filename>_ select _<filename>_ as a [[configuration file|Configuration file]]
 * _-a_ immediately start JIDL
 
 ### Controls
@@ -33,9 +33,9 @@ Launch the class _com.github.ilguido.jidl.jidlcl_.
 
 Launch the class _com.github.ilguido.jidl.gui.jidlss_.
 
-A right-click on the utility icon opens up a menu. Load a configuration file, start logging data (_i.e._ saving data to a database), stop logging data, or quit JIDL from the menu.
+A right-click on the utility icon opens up a menu. Load a [[configuration file|Configuration file]], start logging data (_i.e._ saving data to a database), stop logging data, or quit JIDL from the menu.
 
 ### Command line switches
 
-* _-c <filename>_ select _<filename>_ as a configuration file; when using this switch, it is not possible to select a different configuration file from the system tray utility
+* _-c <filename>_ select _<filename>_ as a [[configuration file|Configuration file]]; when using this switch, it is not possible to select a different configuration file from the system tray utility
 * _-a_ immediately start JIDL
