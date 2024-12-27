@@ -1,9 +1,9 @@
-A MariaDB datalogger reads its configuration from a MariaDB database. It saves the data to the same database.
+A MariaDB datalogger reads its configuration from a MariaDB [[database|Database]]. It saves the data to the same [[database|Database]].
 
 # Section: datalogger
 
 ## Parameter: name
-The name of the MariaDB database.
+The name of the MariaDB [[database|Database]].
 
 ## Parameter: dir
 The working directory.
@@ -12,19 +12,19 @@ The working directory.
 Write _mariadb_ for the MariaDB datalogger.
 
 ## Parameter: username
-The user name to log into the database.
+The user name to log into the [[database|Database]].
 
 ## Parameter: password
-The password to log into the database.
+The password to log into the [[database|Database]].
 
 ## Parameter: server
-The IP address of the database server.
+The IP address of the [[database|Database]] server.
 
 ## Parameter: port
-The port of the database server.
+The port of the [[database|Database]] server.
 
 ## Parameter (optional): key
-A crytpographic key. If this parameter is defined, then it is used to decrypt login credentials stored on the database.
+A crytpographic key. If this parameter is defined, then it is used to decrypt login credentials stored on the [[database|Database]].
 
 # Example
 
@@ -38,5 +38,5 @@ A crytpographic key. If this parameter is defined, then it is used to decrypt lo
     port=50000
     key=mysecretkey
 
-This configuration file: set up a MariaDB datalogger which reads its configuration from the database _jidldb_ on the remote server listening at _192.168.192.168:5000_.
+This configuration file: set up a MariaDB datalogger which reads its configuration from the [[database|Database]] _jidldb_ on the remote server listening at _192.168.192.168:5000_.
 The login credentials for the server are username _user_ and password _123456_.
