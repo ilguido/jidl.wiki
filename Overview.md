@@ -1,5 +1,3 @@
-# Overview
-
 JIDL reads tags (i.e. variables) from PLC devices, it logs read data to a database, then, optionally and eventually, writes some other data to PLC devices. JIDL repeats this loop (read-log-write) continuously until stopped.
 
 JIDL can be useful to debug software, to trace variables, to log activity etc.
