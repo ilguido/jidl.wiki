@@ -52,7 +52,7 @@ The sampling time of the connection, that is the time interval between readings 
 
     | ID      | DATA               |
     |---------|--------------------|
-    |opcua    |[opcua]             |
+    |opcsrv   |[opcsrv]            |
     |         |type=opcua          |
     |         |address=192.168.0.1 |
     |         |port=4840           |
