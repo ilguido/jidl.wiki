@@ -8,6 +8,10 @@ The title of the section is an alphanumeric mnemonic name for the connection.
 
 It is _modbus_ for a Modbus TCP connection.
 
+## Parameter: address
+
+The IP address of the Modbus slave.
+
 ## Parameter: port
 
 The port of the Modbus device.
