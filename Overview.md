@@ -39,3 +39,9 @@ A right-click on the utility icon opens up a menu. Load a [[configuration file|C
 
 * _-c <filename>_ select _<filename>_ as a [[configuration file|Configuration file]]; when using this switch, it is not possible to select a different configuration file from the system tray utility
 * _-a_ immediately start JIDL
+
+# Utilities
+
+The perl script `ini2db.pl`, found in _build/test/_, can convert an INI file into a SQLite db file, ready to be used with JIDL.
+
+As an example, convert the provided `json.ini` file. You can examine the result with an SQLite editor, as DB Browser for SQLite (https://sqlitebrowser.org/).
