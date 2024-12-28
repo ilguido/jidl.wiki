@@ -4,7 +4,7 @@ The title of the section is the alphanumeric mnemonic name of the variable, foll
 
 ## Parameter: address
 
-This is a valid PLC4J address.
+This is a valid [PLC4J](https://plc4x.apache.org) address.
 
 ## Parameter: type
 
@@ -36,13 +36,13 @@ Table _JIDL Configuration_:
     |         |type=TEXT(16)       |
     |         |                    |
 
-# Section: _variable writer
+# Section: _variable writer_
 
 The title of the section is the alphanumeric mnemonic name of the variable, followed by two colons, then the name of the relevant [[S7 connection]] then a "lesser than" character, then a "minus" character, then the full name of a variable reader.
 
 ## Parameter: address
 
-This is a valid PLC4J address.
+This is a valid [PLC4J](https://plc4x.apache.org) address.
 
 ## Parameter: type
 
