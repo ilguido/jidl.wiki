@@ -26,19 +26,19 @@ The discovery option of OPCUA. A boolean value _0_ or _1_.
 
 ## Parameter (optional): username
 
-The user name to log into the OPCUA server. This can be either plain text or encoded. If it is encoded, it must be a BASE64 encoded value of an encrypted user name.
+The user name to log into the OPCUA server. This can be either plain text or encoded. If it is encoded, it must be a BASE64 encoded value of an [[encrypted|Encryption in JIDL]] user name.
 
 ## Parameter (optional): password
 
-The password to log into the OPCUA server. This can be either plain text or encoded. If it is encoded, it must be a BASE64 encoded value of an encrypted password.
+The password to log into the OPCUA server. This can be either plain text or encoded. If it is encoded, it must be a BASE64 encoded value of an [[encrypted|Encryption in JIDL]] password.
 
 ## Parameter (optional): salt
 
-A Base64 encoded salt value to decrypt the _username_ and _password_ parameters.
+A Base64 encoded salt value to [[decrypt|Encryption in JIDL]] the _username_ and _password_ parameters.
 
 ## Parameter (optional): iv
 
-A Base64 encoded initialization vector to decrypt the _username_ and _password_ parameters.
+A Base64 encoded initialization vector to [[decrypt|Encryption in JIDL]] the _username_ and _password_ parameters.
 
 ## Parameter: seconds
 
