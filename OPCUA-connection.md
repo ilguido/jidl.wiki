@@ -1,6 +1,6 @@
-JIDL uses PLC4J to establish an OPCUA connection to a remote OPCUA server.
+JIDL uses [PLC4J](https://plc4x.apache.org) to establish an OPCUA connection to a remote OPCUA server.
 
-# Section: connection
+# Section: _connection_
 
 The title of the section is an alphanumeric mnemonic name for the connection.
 
