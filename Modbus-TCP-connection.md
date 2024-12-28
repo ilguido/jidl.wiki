@@ -1,6 +1,6 @@
 JIDL uses [PLC4J](https://plc4x.apache.org) to establish a Modbus TCP connection to a remote Modbus slave.
 
-# Section: connection
+# Section: _connection_
 
 The title of the section is an alphanumeric mnemonic name for the connection.
 
