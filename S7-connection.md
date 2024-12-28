@@ -1,6 +1,6 @@
-JIDL uses PLC4J to establish a GET/PUT connection to a Siemens PLC.
+JIDL uses [PLC4J](https://plc4x.apache.org) to establish a GET/PUT connection to a Siemens PLC.
 
-# Section: connection
+# Section: _connection_
 
 The title of the section is an alphanumeric mnemonic name for the connection.
 
