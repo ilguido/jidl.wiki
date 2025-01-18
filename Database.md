@@ -35,16 +35,16 @@ In the case of a variable writer the ID must be the alphanumeric name of the var
 JIDL recognizes the following connections:
 
 * [[json|JSON connection]] to a json source (read only)
-* [[modbus|Modbus TCP connection]] to a Modbus TCP source
+* [[modbus-tcp|Modbus TCP connection]] to a Modbus TCP source
 * [[opcua|OPCUA connection]] to an OPCUA source
-* [[S7|S7 connection]] to a Siemens GET/PUT source
+* [[s7|S7 connection]] to a Siemens GET/PUT source
 
 ### Example
 
     | ID      | DATA               |
     |---------|--------------------|
     |conn     |[conn]              |
-    |         |type=S7             |
+    |         |type=s7             |
     |         |address=192.168.1.1 |
     |         |rack=0              |
     |         |slot=2              |
