@@ -6,7 +6,7 @@ The title of the section is an alphanumeric mnemonic name for the connection.
 
 ## Parameter: type
 
-It is _modbus_ for a Modbus TCP connection.
+It is _modbus-tcp_ for a Modbus TCP connection.
 
 ## Parameter: address
 
@@ -33,7 +33,7 @@ The sampling time of the connection, that is the time interval between readings 
     | ID      | DATA               |
     |---------|--------------------|
     |mod      |[mod]               |
-    |         |type=modbus         |
+    |         |type=modbus-tcp     |
     |         |address=192.168.1.2 |
     |         |port=1522           |
     |         |seconds=5           |
