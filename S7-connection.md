@@ -6,7 +6,7 @@ The title of the section is an alphanumeric mnemonic name for the connection.
 
 ## Parameter: type
 
-It is _S7_ for an S7 connection.
+It is _s7_ for an S7 connection.
 
 ## Parameter: address
 
@@ -33,7 +33,7 @@ The sampling time of the connection, that is the time interval between readings 
     | ID      | DATA               |
     |---------|--------------------|
     |conn     |[conn]              |
-    |         |type=S7             |
+    |         |type=s7             |
     |         |address=192.168.1.1 |
     |         |rack=0              |
     |         |slot=2              |
