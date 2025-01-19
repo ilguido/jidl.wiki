@@ -11,6 +11,9 @@ The working directory. This is the place where the SQLite [[database|Database]] 
 ## Parameter: type
 Write _sqlite_ for the SQLite datalogger.
 
+## Parameter (optional): key
+A crytpographic key. If this parameter is defined, then it is used to decrypt login credentials stored on the [[database|Database]].
+
 # Example
 
     [datalogger]
